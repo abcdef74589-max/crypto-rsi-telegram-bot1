@@ -309,11 +309,11 @@
     "NVDAB:15m": "low",
     "PENDLE:15m": "high",
     "牛来:15m": "low",
-    "ZAMA:15m": "high",
+    "ZAMA:15m": "low",
     "AERO:15m": "low",
     "CRV:15m": "high",
     "ZRO:15m": "low",
-    "SKY:15m": "high",
+    "SKY:15m": "low",
     "SNDKB:15m": "low",
     "POL:15m": "high",
     "EURI:15m": "high",
@@ -345,7 +345,7 @@
     "ETH:1h": "low",
     "XAUT:1h": "low",
     "G:1h": "high",
-    "ZAMA:1h": "high",
+    "ZAMA:1h": "low",
     "SOXLB:1h": "low",
     "SEI:1h": "low",
     "QQQB:1h": "low",
@@ -963,7 +963,7 @@
     "METIS:15m": "low",
     "BLUR:15m": "high",
     "SKL:1h": "high",
-    "BLUR:1h": "high",
+    "BLUR:1h": "low",
     "BLUR:4h": "low",
     "KORUB:4h": "low",
     "OSMO:15m": "low",
@@ -1062,11 +1062,11 @@
     "MARSCOIN:1D": "low",
     "SHELL:15m": "high",
     "KITE:15m": "low",
-    "MMT:1h": "high",
+    "MMT:1h": "low",
     "MRVLB:15m": "high",
     "ANTB:15m": "low",
     "ENSO:15m": "low",
-    "MMT:15m": "high",
+    "MMT:15m": "low",
     "SSV:15m": "high",
     "EWYB:15m": "low",
     "BIGTIME:1h": "high",
@@ -1074,10 +1074,12 @@
     "SSV:1h": "high",
     "BMNRB:1h": "low",
     "AMDB:1h": "low",
-    "EWYB:1h": "low"
+    "EWYB:1h": "low",
+    "PARTI:1h": "high",
+    "WCT:1h": "high"
   },
   "sent_messages": {
-    "d728cbc2d94f9c023cdced294b0f359563841c775c83f442530a42d97dff3be7": 1795665960,
-    "7b65c926519815f1f2890fba948296fe7e69b6b84fc9e13640df5ba0d3acc5bf": 1795665960
+    "082506a6257234571e0a107aec4d0f4f00204a98feae518adb8068774eb59b10": 1795899058,
+    "1501de98fe502a88fe69cbbd2d646d8ed6feb46cf9ff9df815130aa910da5c4d": 1795899059
   }
 }
