@@ -1077,10 +1077,11 @@
     "EWYB:1h": "low",
     "PARTI:1h": "high",
     "WCT:1h": "high",
-    "ROBO:15m": "high"
+    "ROBO:15m": "high",
+    "BARD:1h": "high"
   },
   "sent_messages": {
-    "4ec8a50c1a44b3d80b2f6c4c4120381170c52192219bcbb4210199bc7705f11c": 1795975524,
-    "1f16e6773a24e569cb51c47ea0c331bf4f3f01048063f04b25cee52f0c854635": 1795975524
+    "c4891b9d42c83b2e8a8dd3cab80f994de32c0a25011597574cd071c2d306b826": 1796194208,
+    "47f5f11c25fe9aed67468e28d8ef244cdd8f1c4582c9a3fe88d14fd890a8a542": 1796194208
   }
 }
