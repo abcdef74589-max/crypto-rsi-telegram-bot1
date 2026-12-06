@@ -337,8 +337,8 @@
     "PENDLE:1h": "low",
     "ZRO:1h": "low",
     "TUT:15m": "low",
-    "PAXG:15m": "low",
-    "XAUT:15m": "low",
+    "PAXG:15m": "high",
+    "XAUT:15m": "high",
     "SPCXB:15m": "low",
     "G:15m": "low",
     "SPYB:15m": "high",
@@ -388,7 +388,7 @@
     "TIA:4h": "low",
     "A:4h": "high",
     "STRK:15m": "high",
-    "FF:15m": "high",
+    "FF:15m": "low",
     "THE:1h": "low",
     "STRK:1h": "low",
     "AR:15m": "low",
@@ -491,7 +491,7 @@
     "LSK:15m": "low",
     "S:15m": "low",
     "ONE:1h": "low",
-    "JST:15m": "low",
+    "JST:15m": "high",
     "PUMP:15m": "high",
     "XTZ:1h": "high",
     "MARSCOIN:15m": "low",
@@ -1088,7 +1088,7 @@
     "CRV:4h": "low"
   },
   "sent_messages": {
-    "586724aa46f4a10834744bf62eb4e80734421545195c9fe66c4e87488ccd6ef9": 1796442584,
-    "7ab45ed93166c433b0bcdb88bf135c102ad792940814faf460ab07d7fe81e563": 1796442585
+    "2c2085a6d290c7ecb2e158d1ba7f68475949463728872e28fc821b88357b8b05": 1796581226,
+    "4e103f7184a9c2995bc2bd63fb995011f0444106671e63362146ba8c86994985": 1796581226
   }
 }
