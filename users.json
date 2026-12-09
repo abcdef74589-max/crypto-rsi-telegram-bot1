@@ -465,7 +465,7 @@
     "SYN:15m": "low",
     "BONK:1h": "low",
     "ASTER:15m": "high",
-    "ZK:15m": "high",
+    "ZK:15m": "low",
     "ZEC:15m": "low",
     "DASH:15m": "low",
     "CAKE:15m": "low",
@@ -1093,7 +1093,7 @@
     "ACT:4h": "high"
   },
   "sent_messages": {
-    "cfe3af903a5b4979dffb882479a90b964039acb88d90e4fee2e6bfe150cc2898": 1796759432,
-    "2654a65123e6d98405dad5d9067b573fc6f21fc52a5d203be896b1af1a11be49": 1796759432
+    "0ff20056172ddcaf07e2124e23f2dc29d528f1d96a318d6e2100e2afa12e8575": 1796790048,
+    "bb434327b3bcb3d6b6883d048640f16ec893768cd4079327f0b6b6f3f835dd54": 1796790048
   }
 }
