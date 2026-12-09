@@ -281,7 +281,7 @@
     "TRX:15m": "high",
     "ICP:15m": "low",
     "BFUSD:15m": "high",
-    "BTC:15m": "low",
+    "BTC:15m": "high",
     "BCH:15m": "low",
     "MSTRB:15m": "low",
     "ENA:1h": "high",
@@ -585,7 +585,7 @@
     "ICP:4h": "low",
     "KMNO:4h": "high",
     "MITO:1h": "low",
-    "NIL:15m": "low",
+    "NIL:15m": "high",
     "OPG:1h": "high",
     "MINA:1h": "high",
     "SOXLB:4h": "low",
@@ -1093,7 +1093,9 @@
     "ACT:4h": "high"
   },
   "sent_messages": {
-    "0ff20056172ddcaf07e2124e23f2dc29d528f1d96a318d6e2100e2afa12e8575": 1796790048,
-    "bb434327b3bcb3d6b6883d048640f16ec893768cd4079327f0b6b6f3f835dd54": 1796790048
+    "7cb9737102e3823b3ea8ab0dea71382efac88a94d5fed06aa21aa6e607a9c1f0": 1796839480,
+    "b2b6e0eac4ec3a8d38846a3d09cdc2083da3fc028cfa05f5aed5d5cba75429b1": 1796839481,
+    "74dfeb3156b16fad25424bbd17f1e816a6c82aeeb6a414c3b5b1d27577070a35": 1796839618,
+    "962c50e86f4a096ec2572b668f831dcceca3914f7cf0a30313352f594245a6c5": 1796839618
   }
 }
