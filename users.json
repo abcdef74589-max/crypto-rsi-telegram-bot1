@@ -229,7 +229,7 @@
     "LTC:15m": "high",
     "FET:15m": "low",
     "MORPHO:15m": "high",
-    "OP:15m": "low",
+    "OP:15m": "high",
     "CHIP:15m": "high",
     "VIRTUAL:15m": "low",
     "BABY:15m": "high",
@@ -447,7 +447,7 @@
     "LDO:1h": "low",
     "SAGA:1h": "low",
     "C:1h": "high",
-    "FIL:15m": "low",
+    "FIL:15m": "high",
     "POL:1h": "low",
     "ZEN:1h": "low",
     "XUSD:1h": "low",
@@ -664,7 +664,7 @@
     "SUPER:1D": "high",
     "MINA:1D": "high",
     "INTCB:1D": "high",
-    "NOM:15m": "low",
+    "NOM:15m": "high",
     "BOME:15m": "low",
     "PLUME:15m": "low",
     "TST:15m": "high",
@@ -1090,12 +1090,11 @@
     "PORTAL:1h": "high",
     "EDEN:4h": "high",
     "WIN:4h": "high",
-    "ACT:4h": "high"
+    "ACT:4h": "high",
+    "1000CHEEMS:15m": "low"
   },
   "sent_messages": {
-    "7cb9737102e3823b3ea8ab0dea71382efac88a94d5fed06aa21aa6e607a9c1f0": 1796839480,
-    "b2b6e0eac4ec3a8d38846a3d09cdc2083da3fc028cfa05f5aed5d5cba75429b1": 1796839481,
-    "74dfeb3156b16fad25424bbd17f1e816a6c82aeeb6a414c3b5b1d27577070a35": 1796839618,
-    "962c50e86f4a096ec2572b668f831dcceca3914f7cf0a30313352f594245a6c5": 1796839618
+    "799b089009035e0db9caddfc391296550000c32ce4e73792c8dc3637d54c93dc": 1796888140,
+    "8f97c83d69d194f555aedcabd512ca7cabbaf1fb6e5cf17646a0c73f966b3139": 1796888140
   }
 }
