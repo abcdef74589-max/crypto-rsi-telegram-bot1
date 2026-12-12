@@ -636,7 +636,7 @@
     "SKHYB:15m": "low",
     "ETC:1h": "low",
     "CHR:4h": "high",
-    "KITE:4h": "high",
+    "KITE:4h": "low",
     "TRUMP:4h": "low",
     "TUT:4h": "high",
     "MET:15m": "high",
@@ -1092,10 +1092,11 @@
     "WIN:4h": "high",
     "ACT:4h": "high",
     "1000CHEEMS:15m": "low",
-    "MON:15m": "low"
+    "MON:15m": "low",
+    "AT:4h": "high"
   },
   "sent_messages": {
-    "b9b41529519cb0c2c17147ca40f49b840e9530829ae7ad0a5201f0c205d389a6": 1796949386,
-    "a153dfd1caae3267a8453fcdf833d58c89953717ce26e9dd1ebd9ba328246bde": 1796949387
+    "028e2b58c22a2b285f4399201b4c512ea177ac49b5651e6ddc5cb6c69ca9a871": 1797061876,
+    "dc27ed5c786d1762b48caca8069397069b96fc068198d865d6eac4915bda6a25": 1797061876
   }
 }
