@@ -686,7 +686,7 @@
     "AXS:1h": "high",
     "ARK:15m": "low",
     "PIXEL:15m": "low",
-    "MOVR:15m": "high",
+    "MOVR:15m": "low",
     "PYTH:1h": "low",
     "RARE:1h": "high",
     "JTO:1h": "low",
@@ -804,7 +804,7 @@
     "NIGHT:15m": "high",
     "CELO:15m": "low",
     "NIGHT:4h": "high",
-    "MOVR:1h": "high",
+    "MOVR:1h": "low",
     "0G:4h": "high",
     "MOVR:4h": "low",
     "INIT:15m": "low",
@@ -1087,16 +1087,22 @@
     "COINB:4h": "low",
     "CRV:4h": "low",
     "WIN:1h": "high",
-    "PORTAL:1h": "high",
+    "PORTAL:1h": "low",
     "EDEN:4h": "high",
     "WIN:4h": "high",
     "ACT:4h": "high",
     "1000CHEEMS:15m": "low",
     "MON:15m": "low",
-    "AT:4h": "high"
+    "AT:4h": "high",
+    "AT:15m": "low",
+    "TNSR:15m": "low",
+    "AT:1h": "low",
+    "ACT:1h": "low",
+    "BTTC:1h": "high",
+    "ANTB:1h": "low"
   },
   "sent_messages": {
-    "028e2b58c22a2b285f4399201b4c512ea177ac49b5651e6ddc5cb6c69ca9a871": 1797061876,
-    "dc27ed5c786d1762b48caca8069397069b96fc068198d865d6eac4915bda6a25": 1797061876
+    "93f331efec7a12e0b4d8e9b835e6a62dc2088b9c2d427108859979b50b196d0d": 1797213075,
+    "19bb669a30fc2c0a338e574ce038afc2ea3e89589c97747c676c419386e23dc4": 1797213075
   }
 }
