@@ -312,7 +312,7 @@
     "ZAMA:15m": "low",
     "AERO:15m": "low",
     "CRV:15m": "high",
-    "ZRO:15m": "low",
+    "ZRO:15m": "high",
     "SKY:15m": "low",
     "SNDKB:15m": "low",
     "POL:15m": "high",
@@ -680,7 +680,7 @@
     "QI:4h": "high",
     "QNT:4h": "low",
     "QI:15m": "low",
-    "QNT:15m": "low",
+    "QNT:15m": "high",
     "AXS:15m": "low",
     "ARK:1h": "high",
     "AXS:1h": "high",
@@ -1103,7 +1103,7 @@
     "CRWVB:15m": "high"
   },
   "sent_messages": {
-    "89a4bbcae032a21e0e37196d03c27083f8e72a6986eeb5c1cbea51ae12576df5": 1797525343,
-    "390822ce7207f1bfba5dc70f3b8169a69978beeeb640d34784a35fa84768b9cf": 1797525344
+    "befc18936ed41ca560ca92a7d683fa4f3ff41cdba44f42852296265d14d2a5be": 1797624274,
+    "409927871c6ad6bfc82c70ca4b77fc1376597b40d6f42e26dcd53e66f8e76ca4": 1797624275
   }
 }
