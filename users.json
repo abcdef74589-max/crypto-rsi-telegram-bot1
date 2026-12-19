@@ -238,7 +238,7 @@
     "ARB:15m": "low",
     "ENA:15m": "high",
     "LINK:15m": "low",
-    "TAO:15m": "low",
+    "TAO:15m": "high",
     "TRUMP:15m": "low",
     "PENGU:15m": "low",
     "RAY:15m": "low",
@@ -395,7 +395,7 @@
     "TRX:1h": "low",
     "BFUSD:1h": "low",
     "AR:1h": "low",
-    "PEPE:15m": "low",
+    "PEPE:15m": "high",
     "ZEN:15m": "low",
     "SAGA:15m": "high",
     "EIGEN:15m": "low",
@@ -409,7 +409,7 @@
     "EIGEN:4h": "high",
     "PROM:15m": "low",
     "SNXXB:15m": "low",
-    "XUSD:15m": "high",
+    "XUSD:15m": "low",
     "XRP:1h": "low",
     "CRCLB:1h": "low",
     "XLM:1h": "low",
@@ -597,7 +597,7 @@
     "MUBARAK:1h": "low",
     "WIF:1h": "high",
     "WIF:15m": "low",
-    "FLOKI:15m": "low",
+    "FLOKI:15m": "high",
     "FORM:15m": "low",
     "FORM:1h": "high",
     "INTCB:1h": "low",
@@ -1103,7 +1103,7 @@
     "CRWVB:15m": "high"
   },
   "sent_messages": {
-    "befc18936ed41ca560ca92a7d683fa4f3ff41cdba44f42852296265d14d2a5be": 1797624274,
-    "409927871c6ad6bfc82c70ca4b77fc1376597b40d6f42e26dcd53e66f8e76ca4": 1797624275
+    "aa3d46515c6d4f5e35d87d61c78e4db000518cc1ab2b9b64c610a714f44edd5f": 1797668506,
+    "b049a271ec8bdb8c85706040e8004ee27269377cfb1272623bf266e05902d54a": 1797668506
   }
 }
