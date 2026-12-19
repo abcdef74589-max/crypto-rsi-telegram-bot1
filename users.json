@@ -313,7 +313,7 @@
     "AERO:15m": "low",
     "CRV:15m": "high",
     "ZRO:15m": "high",
-    "SKY:15m": "low",
+    "SKY:15m": "high",
     "SNDKB:15m": "low",
     "POL:15m": "high",
     "EURI:15m": "high",
@@ -1103,7 +1103,7 @@
     "CRWVB:15m": "high"
   },
   "sent_messages": {
-    "aa3d46515c6d4f5e35d87d61c78e4db000518cc1ab2b9b64c610a714f44edd5f": 1797668506,
-    "b049a271ec8bdb8c85706040e8004ee27269377cfb1272623bf266e05902d54a": 1797668506
+    "9acbd9b86f4d10bdb0db1656063075dd81a0b16a72857c2a5a9abd90c2a56dc3": 1797690092,
+    "294784ca9ab0eb248619776a0e43387fd58b0e3d69c2070dce4feca4632bbcef": 1797690092
   }
 }
