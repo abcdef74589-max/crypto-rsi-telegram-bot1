@@ -1100,10 +1100,11 @@
     "ACT:1h": "low",
     "BTTC:1h": "high",
     "ANTB:1h": "low",
-    "CRWVB:15m": "high"
+    "CRWVB:15m": "high",
+    "DODO:15m": "high"
   },
   "sent_messages": {
-    "53ef351734e8f66a996e1262ce4d8f27072cec34d81f0c83c0f7b334bdce2660": 1797705282,
-    "71612c4423ee08b0089b8fb9f44d62e8141b1fabec9bd7caba776fbc913d5c07": 1797705283
+    "477e342822c9d997a81cdfab2249cea03ea45c52d41036b4652d348a2a50bcbe": 1797795316,
+    "ab290f8cb9958f0785838ddf1f92bf29252c1cc31d7158ebece72a25e81d36b9": 1797795317
   }
 }
