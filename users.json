@@ -315,7 +315,7 @@
     "ZRO:15m": "high",
     "SKY:15m": "low",
     "SNDKB:15m": "low",
-    "POL:15m": "high",
+    "POL:15m": "low",
     "EURI:15m": "high",
     "QQQB:15m": "high",
     "SEI:15m": "low",
@@ -548,7 +548,7 @@
     "C:15m": "high",
     "DASH:1h": "low",
     "GUN:15m": "low",
-    "HOME:15m": "low",
+    "HOME:15m": "high",
     "ALLO:15m": "high",
     "COTI:1h": "high",
     "ALLO:1h": "high",
@@ -900,7 +900,7 @@
     "HEMI:15m": "low",
     "HEMI:1h": "high",
     "LAZIO:1D": "high",
-    "币安人生:15m": "low",
+    "币安人生:15m": "high",
     "ERA:15m": "low",
     "OGN:1h": "high",
     "ERA:1h": "high",
@@ -1112,9 +1112,7 @@
     "FRAX:4h": "high"
   },
   "sent_messages": {
-    "c57c702a25dd3ba827f514bcc3c497feaf1357017a5d28701adc94383f8db0e4": 1797839352,
-    "a4f36d23e143716eb86515249ee0668fb3f9a0b4f84577fec948081949f92223": 1797839353,
-    "0ead407b8f2de1181f4fa464e17be127885567206ab841721ead615c8cca0ac8": 1797839459,
-    "499a6f25754d4f5f1e6f91bb2372d82c5c6b32e55cd37e499fdc10b2fa8d60e6": 1797839460
+    "f8f749088837c9d5885a22f2459442f8fbdcc6adefb56f0dfb810cca476e5a4c": 1797873637,
+    "9d68039f5022cf32aa156e0fe44a8ce83c63f22f8e2734ea87af121b758dc669": 1797873638
   }
 }
