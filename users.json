@@ -447,7 +447,7 @@
     "LDO:1h": "low",
     "SAGA:1h": "low",
     "C:1h": "high",
-    "FIL:15m": "high",
+    "FIL:15m": "low",
     "POL:1h": "low",
     "ZEN:1h": "low",
     "XUSD:1h": "low",
@@ -1113,7 +1113,7 @@
     "SOMI:15m": "low"
   },
   "sent_messages": {
-    "6edbadbe14497c4fd294295e16d16eaad77e3f9b745ed716689985d04960eef9": 1798099578,
-    "2fbd35ecc126bea0dc15594533999913e15f5a575b65c4a18871688c86e76d6a": 1798099579
+    "37a35026b4834d7bf5a80de6f274ffcd325c56dd5b3f6279d9e7f94ca33e7c73": 1798145465,
+    "a3f939041b81912c82c10aff21f187022e77c054ed7802a8d9ebbf61407346ce": 1798145465
   }
 }
