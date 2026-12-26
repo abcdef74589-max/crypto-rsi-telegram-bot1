@@ -274,7 +274,7 @@
     "CFG:1h": "high",
     "UNI:15m": "high",
     "REZ:15m": "high",
-    "AVAX:15m": "high",
+    "AVAX:15m": "low",
     "AAVE:15m": "high",
     "SHIB:15m": "low",
     "DOGE:15m": "high",
@@ -302,8 +302,8 @@
     "ETH:15m": "high",
     "XRP:15m": "low",
     "CRCLB:15m": "high",
-    "XLM:15m": "high",
-    "GRAM:15m": "high",
+    "XLM:15m": "low",
+    "GRAM:15m": "low",
     "WBTC:15m": "high",
     "GOOGLB:15m": "high",
     "NVDAB:15m": "high",
@@ -1110,10 +1110,12 @@
     "FRAX:15m": "high",
     "FRAX:1h": "high",
     "FRAX:4h": "high",
-    "SOMI:15m": "low"
+    "SOMI:15m": "low",
+    "MOVE:15m": "high",
+    "ME:1h": "high"
   },
   "sent_messages": {
-    "37a35026b4834d7bf5a80de6f274ffcd325c56dd5b3f6279d9e7f94ca33e7c73": 1798145465,
-    "a3f939041b81912c82c10aff21f187022e77c054ed7802a8d9ebbf61407346ce": 1798145465
+    "f38cf48a08006cf6d24fae63a809a4364474ecdaf90ab678ec7c43ce4a311da7": 1798260655,
+    "cbef6a56081e623fdf5daf2ad2239069c600ba64c02f8dacbb89664e70c241e7": 1798260655
   }
 }
