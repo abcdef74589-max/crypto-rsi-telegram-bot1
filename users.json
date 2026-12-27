@@ -1113,10 +1113,11 @@
     "SOMI:15m": "low",
     "MOVE:15m": "high",
     "ME:1h": "high",
-    "SAHARA:15m": "high"
+    "SAHARA:15m": "high",
+    "FOGO:15m": "low"
   },
   "sent_messages": {
-    "aba6d59e34e7e596a70338f6a474d171ca9f2d316c5db28c70e152a4f49decef": 1798284043,
-    "4bf86e2828ef9f421badbea15a4192fef2af91839aba920f0eee5ac2189cc010": 1798284044
+    "3bf854b1669bec870390cf2e6899882c997e5cf19940964dc0ec8bb92abf599d": 1798391979,
+    "72b5262994540f4b6111da976acb05edf139f92bc1b3b4ede6ef3ea008e8120c": 1798391979
   }
 }
