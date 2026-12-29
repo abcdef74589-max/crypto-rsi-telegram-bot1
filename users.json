@@ -279,10 +279,10 @@
     "SHIB:15m": "low",
     "DOGE:15m": "high",
     "TRX:15m": "high",
-    "ICP:15m": "low",
+    "ICP:15m": "high",
     "BFUSD:15m": "high",
     "BTC:15m": "high",
-    "BCH:15m": "low",
+    "BCH:15m": "high",
     "MSTRB:15m": "high",
     "ENA:1h": "high",
     "PUMP:1h": "low",
@@ -413,7 +413,7 @@
     "XRP:1h": "low",
     "CRCLB:1h": "low",
     "XLM:1h": "low",
-    "XPL:15m": "low",
+    "XPL:15m": "high",
     "F:15m": "low",
     "BANK:1h": "high",
     "F:1h": "high",
@@ -447,7 +447,7 @@
     "LDO:1h": "low",
     "SAGA:1h": "low",
     "C:1h": "high",
-    "FIL:15m": "low",
+    "FIL:15m": "high",
     "POL:1h": "low",
     "ZEN:1h": "low",
     "XUSD:1h": "low",
@@ -513,7 +513,7 @@
     "CELR:15m": "low",
     "CELR:1h": "high",
     "JTO:15m": "low",
-    "ALGO:15m": "low",
+    "ALGO:15m": "high",
     "CELR:4h": "high",
     "SKL:4h": "high",
     "VET:4h": "high",
@@ -1068,7 +1068,7 @@
     "ENSO:15m": "low",
     "MMT:15m": "low",
     "SSV:15m": "low",
-    "EWYB:15m": "low",
+    "EWYB:15m": "high",
     "BIGTIME:1h": "high",
     "MANTRA:1h": "high",
     "SSV:1h": "high",
@@ -1107,7 +1107,7 @@
     "NBISB:4h": "high",
     "GENIUS:4h": "low",
     "EDEN:15m": "high",
-    "FRAX:15m": "high",
+    "FRAX:15m": "low",
     "FRAX:1h": "high",
     "FRAX:4h": "high",
     "SOMI:15m": "low",
@@ -1117,7 +1117,7 @@
     "FOGO:15m": "low"
   },
   "sent_messages": {
-    "3bf854b1669bec870390cf2e6899882c997e5cf19940964dc0ec8bb92abf599d": 1798391979,
-    "72b5262994540f4b6111da976acb05edf139f92bc1b3b4ede6ef3ea008e8120c": 1798391979
+    "1dbd43830c29d90345d78a204d12e2f2f60d4a148a7da4a3d031995e25e2d3af": 1798511711,
+    "e4522480fe771e7605d1139002a34cb6af547eabbdcb4c748aca7c3a05066dad": 1798511711
   }
 }
