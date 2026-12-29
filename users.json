@@ -284,7 +284,7 @@
     "BTC:15m": "high",
     "BCH:15m": "high",
     "MSTRB:15m": "high",
-    "ENA:1h": "high",
+    "ENA:1h": "low",
     "PUMP:1h": "low",
     "PEPE:1h": "low",
     "AVAX:1h": "low",
@@ -324,7 +324,7 @@
     "MUB:15m": "low",
     "TIA:15m": "high",
     "BTC:1h": "low",
-    "ZEC:1h": "low",
+    "ZEC:1h": "high",
     "DOGE:1h": "low",
     "SNDKB:1h": "low",
     "MSTRB:1h": "low",
@@ -445,7 +445,7 @@
     "RLUSD:1h": "low",
     "PROVE:1h": "high",
     "LDO:1h": "low",
-    "SAGA:1h": "low",
+    "SAGA:1h": "high",
     "C:1h": "high",
     "FIL:15m": "high",
     "POL:1h": "low",
@@ -569,7 +569,7 @@
     "LUNA:4h": "high",
     "FTT:4h": "high",
     "NIL:1h": "low",
-    "FF:1h": "high",
+    "FF:1h": "low",
     "NIL:4h": "high",
     "SAGA:1D": "high",
     "LTC:1D": "low",
@@ -691,7 +691,7 @@
     "RARE:1h": "high",
     "JTO:1h": "low",
     "VTHO:1h": "low",
-    "JST:1h": "low",
+    "JST:1h": "high",
     "RARE:4h": "high",
     "JST:4h": "low",
     "SUI:1D": "high",
@@ -873,7 +873,7 @@
     "RAD:15m": "low",
     "API3:15m": "high",
     "OGN:15m": "high",
-    "DIA:15m": "high",
+    "DIA:15m": "low",
     "RLC:4h": "high",
     "RAD:4h": "high",
     "EDU:4h": "high",
@@ -1114,10 +1114,11 @@
     "MOVE:15m": "high",
     "ME:1h": "high",
     "SAHARA:15m": "high",
-    "FOGO:15m": "low"
+    "FOGO:15m": "low",
+    "CETUS:1h": "high"
   },
   "sent_messages": {
-    "1dbd43830c29d90345d78a204d12e2f2f60d4a148a7da4a3d031995e25e2d3af": 1798511711,
-    "e4522480fe771e7605d1139002a34cb6af547eabbdcb4c748aca7c3a05066dad": 1798511711
+    "b40d4b52f435a591e9c85c7203256f209d115d32f7b83e4534cf0614ffb07cca": 1798584663,
+    "a4d344b658a5fa1089ee4f2d626930036738f3cf669b6d630aab6d23672d96e7": 1798584663
   }
 }
