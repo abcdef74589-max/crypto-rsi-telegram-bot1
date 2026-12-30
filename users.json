@@ -238,7 +238,7 @@
     "ARB:15m": "high",
     "ENA:15m": "high",
     "LINK:15m": "high",
-    "TAO:15m": "high",
+    "TAO:15m": "low",
     "TRUMP:15m": "low",
     "PENGU:15m": "low",
     "RAY:15m": "low",
@@ -309,11 +309,11 @@
     "NVDAB:15m": "high",
     "PENDLE:15m": "high",
     "牛来:15m": "low",
-    "ZAMA:15m": "low",
-    "AERO:15m": "low",
+    "ZAMA:15m": "high",
+    "AERO:15m": "high",
     "CRV:15m": "high",
     "ZRO:15m": "high",
-    "SKY:15m": "low",
+    "SKY:15m": "high",
     "SNDKB:15m": "low",
     "POL:15m": "low",
     "EURI:15m": "high",
@@ -1115,10 +1115,12 @@
     "ME:1h": "high",
     "SAHARA:15m": "high",
     "FOGO:15m": "low",
-    "CETUS:1h": "high"
+    "CETUS:1h": "high",
+    "CETUS:15m": "low",
+    "RED:15m": "high"
   },
   "sent_messages": {
-    "b40d4b52f435a591e9c85c7203256f209d115d32f7b83e4534cf0614ffb07cca": 1798584663,
-    "a4d344b658a5fa1089ee4f2d626930036738f3cf669b6d630aab6d23672d96e7": 1798584663
+    "4692f1c03db0f537e4770344c53e1e3e70061e266318ba4a0174bd7f01732fe1": 1798626988,
+    "2847a7d2423db4a63cb78deb88d83ac1981553354c65eb24a11caabd84e129b4": 1798626989
   }
 }
