@@ -548,7 +548,7 @@
     "C:15m": "high",
     "DASH:1h": "low",
     "GUN:15m": "low",
-    "HOME:15m": "high",
+    "HOME:15m": "low",
     "ALLO:15m": "low",
     "COTI:1h": "high",
     "ALLO:1h": "high",
@@ -744,7 +744,7 @@
     "SPELL:1D": "high",
     "KMNO:1D": "high",
     "KITE:1D": "high",
-    "HYPE:15m": "low",
+    "HYPE:15m": "high",
     "COW:15m": "high",
     "W:15m": "low",
     "W:1h": "low",
@@ -1120,7 +1120,7 @@
     "RED:15m": "high"
   },
   "sent_messages": {
-    "4692f1c03db0f537e4770344c53e1e3e70061e266318ba4a0174bd7f01732fe1": 1798626988,
-    "2847a7d2423db4a63cb78deb88d83ac1981553354c65eb24a11caabd84e129b4": 1798626989
+    "a1cb1e2d013c99e99ec00c29eb8c71866b58f2fb3ac6ce1af9cb2e80ab18af13": 1798716962,
+    "c1c7b0e3249df6ee099ecca43f1c352eada1382bfe1a50eecd2c278f993e4028": 1798716963
   }
 }
