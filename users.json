@@ -240,7 +240,7 @@
     "LINK:15m": "high",
     "TAO:15m": "low",
     "TRUMP:15m": "low",
-    "PENGU:15m": "low",
+    "PENGU:15m": "high",
     "RAY:15m": "low",
     "ETHFI:15m": "low",
     "NEAR:1h": "low",
@@ -278,7 +278,7 @@
     "AAVE:15m": "high",
     "SHIB:15m": "low",
     "DOGE:15m": "high",
-    "TRX:15m": "high",
+    "TRX:15m": "low",
     "ICP:15m": "high",
     "BFUSD:15m": "high",
     "BTC:15m": "high",
@@ -1117,10 +1117,12 @@
     "FOGO:15m": "low",
     "CETUS:1h": "high",
     "CETUS:15m": "low",
-    "RED:15m": "high"
+    "RED:15m": "high",
+    "BANANA:15m": "low",
+    "TLM:15m": "high"
   },
   "sent_messages": {
-    "a1cb1e2d013c99e99ec00c29eb8c71866b58f2fb3ac6ce1af9cb2e80ab18af13": 1798716962,
-    "c1c7b0e3249df6ee099ecca43f1c352eada1382bfe1a50eecd2c278f993e4028": 1798716963
+    "d80b5c51ef927a8387f200f863e2bab367fac310434198b6ffdc7afe33af12d4": 1798816783,
+    "3739a8bf422b7eaa6266ed678bd314657a5c2ee312ff01f49c0c79163385c8e7": 1798816784
   }
 }
